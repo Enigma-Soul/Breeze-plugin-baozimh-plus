@@ -5,7 +5,7 @@ export function buildPluginInfo(): InfoContract {
   return {
     name: "包子漫画 Plus",
     uuid: PLUGIN_ID,
-    iconUrl: "https://www.baozimh.com/favicon.ico",
+    iconUrl: "https://raw.githubusercontent.com/Enigma-Soul/Breeze-plugin-baozimh-plus/main/assets/icon.png",
     creator: {
       name: "Enigma_Soul",
       describe: "包子漫画增强插件",
